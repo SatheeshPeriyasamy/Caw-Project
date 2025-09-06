@@ -1,0 +1,73 @@
+# 🌙 CAW Frontend 
+<p align="center">
+  <a href="https://caw.is">
+      <img src="public/assets/tokens/caw.png" height="128">
+  </a>  
+<br>
+<br>
+</p>
+
+# About CAW - A Hunters Dream
+
+## Getting Started
+
+Create an .env file (be aware that this file is not tracked by git) and add the following:
+
+```bash
+ALCHEMY_API_KEY=SOME-STRING-OF-CHARS
+INFURA_API_KEY=SOME-STRING-OF-CHARS
+JSON_RPC_URL="https://rpc.builder0x69.io"
+NETWORK="goerli"
+
+```
+> INFURA_API_KEY : Make sure to create a WEB3 API (Formely Ethereum) project on Infura and add the API key here.
+
+# Run the following commands:
+
+```sh
+Clone the project
+
+Node version: 16 | 18 | 20
+
+npm install
+
+# Production
+npm run dev
+npm build
+
+# Using the Chrome
+and visit http://localhost:3000
+```
+
+--------
+```sh
+Clone the project
+
+Click the install.bat file
+
+The project will appear
+```
+
+## Contributing
+Would you like to contribute to this project?
+
+This project is open source and welcomes contributions. We focus layer on the CAW Manifesto. We are in the early stages of a Social Clearing house.
+
+We are looking for people who want to contribute to the project, not just the code.
+
+## Recommended extensions
+ - [BetterComments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+ - [GitLents](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+ - [ENV](https://marketplace.visualstudio.com/items?itemName=IronGeek.vscode-env)
+
+## Built with
+ - [TypeScript](https://www.typescriptlang.org/)
+ - [Next.js](https://nextjs.org/)
+ - [Chakra UI](https://chakra-ui.com/)
+ - [Ethers.js](https://docs.ethers.io/v5/)
+ - [Wagmi](https://wagmi.sh/)
+ - [RainbowKit](https://www.rainbowkit.com/)
+
+## Next Steps
+- [ ] Add more documentation
+- [ ] Add other guidelines
